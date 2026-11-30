@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Docker
+- Docker builds with `NITRO_PRESET=node-server` (set in Dockerfile, not vite.config.ts) and runs `.output/server/index.mjs` on HOST=0.0.0.0, PORT=3000 — keeps Lovable's Cloudflare publish build untouched.

@@ -22,3 +22,19 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Docker
+
+```bash
+docker compose up --build
+# open http://localhost:3000
+```
+
+No `.env` or API keys are required. Without Compose:
+
+```bash
+docker build -t voicekhata .
+docker run -p 3000:3000 voicekhata
+```
+
+Locally without Docker: `npm run build:docker && npm start`.
